@@ -15,7 +15,7 @@ Sou educadora e escritora de livros infantis, moro em Portugal e estou em transi
 - [site-bebe-livre](https://github.com/ludnice11-lang/site-bebe-livre) - site Bebê Livre
 - [projetojogo](https://github.com/ludnice11-lang/projetojogo) - jogo q estou criando
 - [guia-de-codigos](https://github.com/ludnice11-lang/guia-de-codigos) - minhas anotações de estudo
-- [aula-javascript](https://github.com/ludnice11-lang/aula-javascript) - exercícios das aulas de JavaScript
+
 
 
 ## O que procuro
