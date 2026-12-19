@@ -11,6 +11,7 @@ Sou educadora e escritora de livros infantis, moro em Portugal e estou em transi
 ## Meus projetos
 
 - [MeuSite](https://ludnice.pt/) - meu site para trabalhos freelancer
+- [planosdeaula](https://ludnice11-lang.github.io/planodeaula/) - site com ideias para aulas da creche ao 1ºciclo
 - [port-folio](https://github.com/ludnice11-lang/port-folio) - meu portfólio feito c/ Angular
 - [site-bebe-livre](https://github.com/ludnice11-lang/site-bebe-livre) - site Bebê Livre
 - [projetojogo](https://github.com/ludnice11-lang/projetojogo) - jogo q estou criando
